@@ -1,0 +1,25 @@
+<form class="kdm-signup__step" data-kdm-signup-step="verification" method="post" hidden>
+  <p class="kdm-signup__eyebrow">Шаг 2 из&nbsp;4 · Подтверждение почты</p>
+  <div class="kdm-signup__step-content">
+    <div class="kdm-signup__copy">
+      <h3 tabindex="-1">Проверьте почту</h3>
+      <div class="kdm-signup__verification-copy d-flex flex-column gap-2">
+        <p>Почта для&nbsp;подтверждения: <span data-kdm-signup-email></span>.</p>
+        <p class="kdm-signup__muted" id="signup-code-hint">В&nbsp;предпросмотре письмо не&nbsp;отправляется. Введите любые шесть цифр.</p>
+      </div>
+    </div>
+    <div class="kdm-signup__code-field">
+      <label for="signup-code">Код из&nbsp;письма</label>
+      <div class="kdm-signup__code">
+        <input id="signup-code" name="code" type="text" inputmode="numeric" autocomplete="one-time-code" maxlength="6" pattern="[0-9]{6}" required aria-describedby="signup-code-hint" />
+        <div class="kdm-signup__digits" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span></div>
+      </div>
+      <button class="kdm-signup__link" type="button" data-kdm-signup-resend>Отправить код еще раз</button>
+      <p class="kdm-signup__muted" data-kdm-signup-resend-status role="status" hidden></p>
+    </div>
+    <div class="kdm-signup__actions">
+      <button class="kdm-button kdm-signup__back" type="button" data-kdm-signup-back>Назад</button>
+      <button class="kdm-button kdm-button--blue" type="submit" disabled>Подтвердить почту</button>
+    </div>
+  </div>
+</form>

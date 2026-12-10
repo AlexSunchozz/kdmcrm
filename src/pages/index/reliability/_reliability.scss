@@ -1,0 +1,134 @@
+.kdm-reliability {
+  padding-block: 48px;
+  overflow-wrap: anywhere;
+
+  &__eyebrow {
+    @include text('navigation');
+    margin: 0 0 8px;
+    color: var(--kdm-orange);
+    font-size: 10px;
+    text-transform: uppercase;
+  }
+
+  &__title {
+    @include text('hero-title');
+    position: relative;
+    z-index: 1;
+    margin: 0;
+    line-height: 0.9;
+  }
+
+  &__title-accent { color: var(--kdm-orange); }
+
+  &__subtitle {
+    font-size: 22px;
+    line-height: 1;
+  }
+
+  &__content {
+    gap: 8px;
+    margin-top: 16px;
+  }
+
+  &__image {
+    width: 100%;
+    aspect-ratio: 1;
+    flex-shrink: 0;
+    object-fit: cover;
+  }
+
+  &__copy { min-width: 0; }
+
+  &__lead, &__benefit-title {
+    margin: 0;
+    font-size: 16px;
+    letter-spacing: -0.02em;
+    line-height: 1.1;
+  }
+
+  &__lead { font-weight: 700; }
+  &__benefit-title { font-weight: 600; }
+
+  &__description, &__benefit-description {
+    margin: 0;
+    font-size: 12px;
+    font-weight: 300;
+    line-height: 1.5;
+  }
+
+  &__description {
+    margin: 16px 0 0 38px;
+    text-box: trim-both cap alphabetic;
+  }
+
+  &__benefits {
+    margin: 32px 0 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  &__benefit-description { color: rgba(38, 38, 38, 0.6); }
+
+  @include media-breakpoint-up(sm) {
+    &__content { gap: 16px; }
+    &__image { width: calc(50% - 8px); }
+    &__benefits { margin-top: 24px; }
+  }
+
+  @include media-breakpoint-between(md, lg) {
+    &__container { padding-inline: $page-gutter; }
+  }
+
+  @include media-breakpoint-up(md) {
+    padding-block: 64px;
+
+    &__eyebrow { margin-bottom: 16px; font-size: 14px; }
+    &__title { font-size: 56px; }
+    &__subtitle { margin-top: -2px; font-size: 60px; }
+    &__content { gap: 24px; margin-top: 24px; }
+    &__image { width: calc(50% - 12px); }
+    &__lead, &__benefit-title { font-size: 24px; }
+    &__description, &__benefit-description { font-size: 16px; }
+    &__benefits { margin-top: 16px; }
+  }
+
+  @include media-breakpoint-up(lg) {
+    --kdm-reliability-image-width: clamp(365px, calc(365px + (100vw - 992PX) * 21 / 26), 533px);
+
+    padding-block: 100px;
+
+    &__eyebrow { margin-bottom: 25px; }
+    &__title { font-size: 72px; }
+    &__subtitle { margin-inline-start: calc(var(--kdm-reliability-image-width) - 8px); }
+    &__content { gap: 0; margin-top: -16px; }
+    &__image { width: var(--kdm-reliability-image-width); aspect-ratio: 365 / 364; }
+    &__copy { flex: 1 1 auto; margin-inline-start: -8px; padding-top: 64px; }
+    &__benefits { margin-top: 24px; }
+    &__benefit { min-width: 0; flex: 1 1 0; }
+  }
+
+  @include media-breakpoint-up(xl) {
+    --kdm-reliability-copy-inset: clamp(0px, calc((100vw - 1200PX) * 11 / 24), 110px);
+
+    &__title { font-size: 80px; }
+    &__title-accent { max-width: 1042px; }
+    &__subtitle { margin-inline-start: 517px; margin-inline-end: calc(var(--kdm-reliability-copy-inset) * 71 / 110); }
+    &__content { justify-content: space-between; margin-top: -30.5px; }
+    &__image {
+      width: 533px;
+      aspect-ratio: 1;
+      margin-inline-start: clamp(0px, calc((100vw - 1200PX) * 17 / 240), 17px);
+    }
+
+    &__copy {
+      max-width: 548px;
+      margin-inline-start: 23px;
+      margin-inline-end: var(--kdm-reliability-copy-inset);
+      padding-top: 187px;
+    }
+
+    &__lead { font-size: 32px; }
+    &__description { margin: 32px 0 0 80px; font-size: 18px; }
+    &__benefits { margin-top: 0; }
+  }
+}

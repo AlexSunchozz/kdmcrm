@@ -1,0 +1,258 @@
+.kdm-hero {
+  position: relative;
+  isolation: isolate;
+  container-type: inline-size;
+  overflow-x: clip;
+  padding-block: 24px 16px;
+
+  p, h1, figure { margin: 0; }
+
+  &__backdrop {
+    position: absolute;
+    z-index: -1;
+    inset: 0;
+    clip-path: inset(0);
+    pointer-events: none;
+
+    &::before, &::after {
+      content: '';
+      position: absolute;
+      background: var(--kdm-line);
+      mask-repeat: no-repeat;
+      mask-size: 100% 100%;
+    }
+
+    &::before {
+      top: -27px;
+      left: calc(50% - 17px);
+      width: 686.93px;
+      height: 656.191px;
+      transform: translateX(-50%) scaleX(-1);
+      mask-image: url('../img/hero/pattern-mobile.png');
+    }
+
+    &::after { display: none; }
+  }
+
+  &__layout { position: relative; }
+  &__intro { gap: 14px; }
+  &__heading { gap: 9px; min-width: 0; }
+
+  &__title {
+    @include text('hero-title');
+    color: var(--kdm-orange);
+
+    span { display: block; }
+  }
+
+  &__eyebrow {
+    @include text('navigation');
+    color: var(--kdm-orange);
+    text-transform: uppercase;
+  }
+
+  &__offer { gap: 10px; }
+  &__duration { @include text('hero-duration'); }
+  &__description { @include text('hero-description'); }
+
+  &__price {
+    position: relative;
+    width: 113px;
+    height: 29.657px;
+    flex: none;
+
+    svg {
+      position: absolute;
+      top: -8.49px;
+      left: -9.8px;
+      width: 131.289px;
+      height: 47.9464px;
+    }
+  }
+
+  &__note {
+    align-self: stretch;
+    padding: 8px 14px;
+    border-radius: 4px;
+    background: var(--kdm-white);
+    box-shadow: -1px 1px 7px rgba(192, 192, 192, 0.4);
+    font-size: 12px;
+    font-weight: 300;
+    line-height: 1.3;
+    text-align: center;
+
+    strong { font-weight: 500; }
+  }
+
+  &__layout > &__note { margin-top: 12px; }
+  &__preview { position: relative; min-width: 0; }
+  &__layout > &__preview { margin-top: 26px; }
+
+  &__image {
+    position: relative;
+    overflow: hidden;
+    aspect-ratio: 343 / 164;
+    border-radius: 4px;
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.1);
+
+    img {
+      position: absolute;
+      top: 0;
+      left: -1.09%;
+      width: 102.18%;
+      max-width: none;
+      height: 110.98%;
+    }
+  }
+
+  &__reminder {
+    position: absolute;
+    top: -13px;
+    right: -14px;
+    padding: 8px;
+    border: 1px solid var(--kdm-orange);
+    border-radius: 5.47px;
+    background: var(--kdm-white);
+    box-shadow: 0 0 10px rgba(213, 213, 213, 0.4);
+    line-height: 1.3;
+    transform: rotate(4.36deg);
+
+    svg { display: none; flex: none; }
+    > span { gap: 2.735px; }
+  }
+
+  &__reminder-time { color: var(--kdm-orange); font-size: 9.572px; }
+  &__reminder-text { opacity: 0.8; font-size: 5.47px; white-space: nowrap; }
+  &__actions { margin-top: 16px; }
+
+  @include media-breakpoint-up(sm) {
+    &__title span { display: inline; }
+    &__backdrop::before { top: -26px; }
+  }
+
+  @include media-breakpoint-up(md) {
+    padding-bottom: 48px;
+
+    &__backdrop { clip-path: inset(-96px 0 0); }
+
+    &__backdrop::before, &__backdrop::after {
+      width: 1111.95px;
+      height: 1062.191px;
+      mask-image: url('../img/hero/pattern.png');
+    }
+
+    &__backdrop::before {
+      top: auto;
+      bottom: -134.19px;
+      left: calc(50% - 671px);
+      transform: none;
+    }
+
+    &__backdrop::after {
+      display: block;
+      right: calc(50% - 566.95px);
+      bottom: -55.19px;
+      transform: scaleX(-1);
+    }
+
+    &__intro { gap: 16px; }
+    &__heading { gap: 10px; }
+    &__title span { display: block; }
+    &__offer { gap: 15px; }
+
+    &__price {
+      width: 173px;
+      height: 45.405px;
+
+      svg { top: -13px; left: -15px; width: 201px; height: 73.4046px; }
+    }
+
+    &__note {
+      align-self: flex-start;
+      padding: 8px 16px;
+      border-radius: 8px;
+      font-size: 14px;
+    }
+
+    &__layout > &__note { margin-top: 16px; }
+    &__layout > &__preview { margin-top: 24px; }
+
+    &__image {
+      aspect-ratio: 1025 / 544;
+      border-radius: 8px;
+
+      img { left: 0; width: 100%; height: 100%; object-fit: cover; }
+    }
+
+    &__reminder {
+      top: -20px;
+      right: 4px;
+      gap: 8px;
+      padding: 12px;
+      border-radius: 8px;
+      box-shadow: 0 0 15px rgba(213, 213, 213, 0.4);
+
+      svg { display: block; width: 16px; height: 16px; }
+      > span { gap: 4px; }
+    }
+
+    &__reminder-time { font-size: 14px; }
+    &__reminder-text { font-size: 8px; }
+  }
+
+  @include media-breakpoint-up(lg) {
+    --hero-gap: 24px;
+    --hero-gutter: #{$page-gutter-tablet};
+    --hero-copy: min(548px, calc(50vw - var(--hero-gutter) - var(--hero-gap) / 2));
+    --hero-preview-offset: 19px;
+    --hero-reminder-end: 24px;
+
+    padding-block: 42px 48px;
+
+    &__backdrop::before { bottom: -399.19px; left: calc(50% - 783px); }
+    &__backdrop::after { right: calc(50% - 678.95px); bottom: -320.19px; }
+    &__intro, &__actions { width: var(--hero-copy); }
+    &__intro { gap: 19px; }
+    &__heading { margin-top: 5px; }
+    &__layout > &__note { margin-top: 48px; }
+
+    &__layout > &__preview {
+      position: absolute;
+      inset: var(--hero-preview-offset) 0 auto calc(var(--hero-gutter) + var(--hero-copy) + var(--hero-gap));
+      margin: 0;
+    }
+
+    &__image { width: 847px; height: 450px; aspect-ratio: auto; }
+    &__reminder { top: 391px; right: var(--hero-reminder-end); }
+  }
+
+  @include media-breakpoint-up(xl) {
+    --hero-gap: clamp(24px, calc(10vw / 3 - 16px), 32px);
+    --hero-gutter: #{$page-gutter-desktop};
+    --hero-copy: 548px;
+    --hero-preview-offset: 0px;
+    --hero-reminder-end: clamp(43px, calc(2.5vw + 13px), 49px);
+    --hero-preview-bleed: max(0px, calc((100cqw - #{$container-max}) / 2));
+
+    padding-block: 40px 108.6px;
+
+    &__backdrop::before {
+      bottom: -358.19px;
+      left: clamp(-557px, calc(112.5vw - 1907px), -287px);
+    }
+
+    &__backdrop::after {
+      right: clamp(-332.95px, calc(62.5vw - 1082.95px), -182.95px);
+      bottom: -279.19px;
+    }
+
+    &__layout > &__note { margin-top: 60px; }
+    &__layout > &__preview {
+      inset-inline-start: calc(var(--hero-gutter) + var(--hero-copy) + var(--hero-gap) + var(--hero-preview-bleed));
+      inset-inline-end: calc(-1 * var(--hero-preview-bleed));
+    }
+
+    &__reminder { top: 411px; }
+    &__actions { margin-top: 24px; }
+  }
+}

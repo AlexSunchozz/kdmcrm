@@ -1,0 +1,53 @@
+@use 'sass:math';
+
+// Масштабируются rem-размеры. Брейкпоинты и верхний регистр PX остаются в пикселях.
+html {
+  @media (prefers-reduced-motion: no-preference) {
+    scroll-behavior: smooth;
+  }
+
+  @media (width < $scale-mobile) {
+    font-size: max(
+      calc(100vw / #{math.div($scale-mobile, $scale-root * 1px)}),
+      #{$scale-root * math.div($scale-floor, $scale-mobile)}PX
+    );
+  }
+
+  @media (min-width: $scale-wide) {
+    font-size: calc(100vw / #{math.div($scale-wide, $scale-root * 1px)});
+  }
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: $font-family;
+  color: var(--kdm-ink);
+  background: var(--kdm-white);
+  overflow-wrap: break-word;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.kdm-container {
+  width: 100%;
+  max-width: $container-max;
+  margin-inline: auto;
+  padding-inline: $page-gutter;
+
+  @include media-breakpoint-up(md) {
+    padding-inline: $page-gutter-tablet;
+  }
+
+  @include media-breakpoint-up(xl) {
+    padding-inline: $page-gutter-desktop;
+  }
+}

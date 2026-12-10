@@ -1,0 +1,56 @@
+<!-- Figma: 11:1752, 11:1784, 11:1833, 11:1856, 11:1879, 11:1902. Новые ряды из 11:1752 адаптируются по схеме «Сделок». -->
+<section class="kdm-deals" aria-labelledby="deals-title">
+  <div class="kdm-container">
+    <h2 class="kdm-deals__title" id="deals-title">
+      Понятнее
+      <span class="kdm-deals__title-line d-block">и&nbsp;удобнее аналогов</span>
+      <span class="kdm-deals__subtitle d-block">Смотрите сами</span>
+    </h2>
+
+    <div class="kdm-deals__content d-flex flex-column flex-lg-row align-items-lg-start justify-content-lg-between gap-4">
+      <div class="kdm-deals__visual">
+        <div class="kdm-deals__image-group">
+          <img class="kdm-deals__image d-block" src="@@root/img/deals/crm-deals.webp" width="1270" height="656" alt="Список сделок в Доброй CRM" loading="lazy" decoding="async" />
+          <div class="kdm-deals__detail">
+            <img src="@@root/img/deals/deal-detail.webp" width="1316" height="1195" alt="" loading="lazy" decoding="async" />
+          </div>
+        </div>
+      </div>
+
+      <div class="kdm-deals__copy d-flex flex-column align-items-md-start">
+        <div class="kdm-deals__intro">
+          <p class="kdm-deals__eyebrow">Сделки</p>
+          <h3 class="kdm-deals__lead">Открыли и&nbsp;сразу видите,<br />кому звонить</h3>
+          <p class="kdm-deals__description">Клиент, сумма, статус, комментарий и&nbsp;следующий шаг лежат в&nbsp;одной строке. Обучать сотрудников<br class="d-none d-lg-inline" /> не&nbsp;нужно, они&nbsp;легко разберутся сами. Страницы открываются мгновенно.</p>
+        </div>
+        <button class="kdm-button kdm-button--blue kdm-deals__cta" type="button" data-kdm-action="signup">Попробовать бесплатно</button>
+      </div>
+    </div>
+
+    @@include('pages/index/deals/feature.html', {
+      "variant": "reminders", "order": "order-lg-1", "eyebrow": "Напоминания",
+      "title": "Клиент не&nbsp;потеряется,<br />пока вы&nbsp;заняты",
+      "description": "Поставили дату и&nbsp;время прямо в&nbsp;сделке. В&nbsp;нужный момент CRM напомнит. Сделки, которые давно<br class='d-none d-lg-inline' /> не&nbsp;трогали, собираются в&nbsp;отдельный список.<br /> Через сколько дней считать сделку забытой, решаете вы.",
+      "alt": "Список сделок и напоминание о звонке клиенту",
+      "imageWidth": 1270, "imageHeight": 656
+    })
+
+    @@include('pages/index/deals/testimonial.html')
+
+    @@include('pages/index/deals/feature.html', {
+      "variant": "analytics", "order": "", "eyebrow": "Сквозная аналитика",
+      "title": "Какая реклама приносит деньги, а&nbsp;какая только заявки?",
+      "description": "<p>Каждая заявка записывается с&nbsp;источником. Вы&nbsp;видите: сколько пришло из&nbsp;Директа, сколько из&nbsp;них купили и&nbsp;на&nbsp;какую сумму. Путь целиком: источник, заявка, продажа, выручка.</p><p>Отчеты считаются сами. Ничего выгружать и&nbsp;склеивать не&nbsp;надо.</p>",
+      "alt": "Отчет по источникам заявок, продажам и выручке",
+      "imageWidth": 2466, "imageHeight": 1596
+    })
+
+    @@include('pages/index/deals/feature.html', {
+      "variant": "sales", "order": "order-lg-1", "eyebrow": "Продажи",
+      "title": "Видно, где теряются клиенты и&nbsp;кто&nbsp;что&nbsp;продал",
+      "description": "CRM покажет, на&nbsp;каком шаге клиенты уходят. Отчет по&nbsp;менеджерам: сколько заявок получили, сколько довели до&nbsp;оплаты. Прогноз по&nbsp;сделкам в&nbsp;работе подскажет, на&nbsp;что&nbsp;рассчитывать в&nbsp;этом месяце.",
+      "alt": "Отчет по этапам воронки и продажам менеджеров",
+      "imageWidth": 2452, "imageHeight": 1588
+    })
+  </div>
+</section>

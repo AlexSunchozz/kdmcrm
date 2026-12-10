@@ -1,0 +1,13 @@
+@each $name, $_ in $type {
+  $class: if($name == 'btn', 'btn-text', $name);
+
+  .#{$kdm-prefix}-#{$class} {
+    @include text($name);
+  }
+}
+
+@each $name, $value in $colors {
+  .#{$kdm-prefix}-color-#{$name} {
+    color: $value;
+  }
+}

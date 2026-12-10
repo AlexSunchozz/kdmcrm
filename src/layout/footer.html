@@ -1,0 +1,49 @@
+<!-- Figma 19:5959, 19:5860, 19:5787, 19:5714, 19:5641, 19:5495. С 768 px футер делится на три колонки. -->
+<footer class="kdm-footer">
+  <div class="kdm-container kdm-footer__layout">
+    <div class="kdm-footer__brand">
+      <a class="kdm-footer__home" href="/" aria-label="Добрая CRM — главная">
+        <picture>
+          <source media="(min-width: 768px)" srcset="@@root/img/footer/brand.svg" width="145" height="57.6735" />
+          <img src="@@root/img/footer/brand-mobile.svg" width="86" height="34.2064" alt="" />
+        </picture>
+      </a>
+      <p class="kdm-footer__copyright">© Добрая CRM. <br />Все права защищены 2026</p>
+    </div>
+
+    <nav class="kdm-footer__nav" aria-label="Навигация в подвале">
+      <ul class="kdm-footer__links d-flex flex-column gap-3" role="list">
+        @@include('layout/navigation-links.html')
+      </ul>
+    </nav>
+
+    <address class="kdm-footer__contacts">
+      <div class="kdm-footer__contact-details d-flex flex-column gap-4">
+        <a class="kdm-footer__phone" href="tel:+78123098608">+7&nbsp;(812)&nbsp;309-86-08</a>
+        <a class="kdm-footer__phone" href="tel:+74997030052">+7&nbsp;(499)&nbsp;703-00-52</a>
+        <p>195299, Санкт-Петербург, Киришская, 2А</p>
+      </div>
+      <div class="kdm-footer__socials d-flex gap-2">
+        <a href="https://t.me/naletovm" target="_blank" rel="noopener noreferrer" aria-label="Telegram">
+          <img src="@@root/img/footer/telegram.svg" width="40.0019" height="40.2532" alt="" />
+        </a>
+        <a href="https://max.ru/u/f9LHodD0cOLhVGYxW2QrOpKnT3zpckAvSPUA_H_cJm9EV1pxKySE5cMNsSo" target="_blank" rel="noopener noreferrer" aria-label="MAX">
+          <img src="@@root/img/footer/max.svg" width="40" height="40.252" alt="" />
+        </a>
+      </div>
+    </address>
+
+    <ul class="kdm-footer__legal d-flex flex-column" role="list">
+      <li>Политика конфиденциальности</li>
+      <li>Согласие на&nbsp;обработку персональных данных</li>
+      <li><button class="kdm-footer__cookie-settings" type="button" data-kdm-cookie-settings aria-controls="cookie-banner">Файлы cookie</button></li>
+    </ul>
+
+    <a class="kdm-footer__credit" href="https://kdm1.ru/" target="_blank" rel="noopener noreferrer" aria-label="Сделано в Клинике доброго маркетолога">
+      <span class="kdm-footer__credit-mark">
+        <img src="@@root/img/footer/credit-mark.svg" width="51.0903" height="38.2354" alt="" />
+      </span>
+      <img class="kdm-footer__credit-text" src="@@root/img/footer/credit-text.svg" width="124.174" height="25.7649" alt="" />
+    </a>
+  </div>
+</footer>

@@ -1,0 +1,29 @@
+<!-- Figma 21:6348 и 21:6349. С xl вводный текст и форма стоят рядом. -->
+<div class="modal fade kdm-signup" id="signup-modal" tabindex="-1" aria-labelledby="signup-title" aria-hidden="true">
+  <div class="modal-dialog modal-fullscreen">
+    <div class="modal-content">
+      <div class="modal-body kdm-signup__body">
+        <div class="kdm-signup__screen">
+          <button class="kdm-signup__close" type="button" data-bs-dismiss="modal" aria-label="Закрыть форму">
+            <img src="@@root/img/signup/close.svg" width="24" height="24" alt="" />
+          </button>
+          <div class="kdm-container kdm-signup__layout">
+            <div class="kdm-signup__intro">
+              <p class="kdm-signup__eyebrow">Добро пожаловать</p>
+              <div class="kdm-signup__intro-copy d-flex flex-column">
+                <h2 id="signup-title">Начните вести сделки в&nbsp;Доброй CRM</h2>
+                <p>Создайте аккаунт, настройте этапы продаж — и&nbsp;добавьте первую сделку.</p>
+              </div>
+            </div>
+            <div class="kdm-signup__panel">
+              @@include('ui/signup/account.html')
+              @@include('ui/signup/verification.html')
+              @@include('ui/signup/company.html')
+              @@include('ui/signup/complete.html')
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

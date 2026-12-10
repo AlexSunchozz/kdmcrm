@@ -1,0 +1,21 @@
+<!-- Figma: 14:2263, 14:2302, 14:2377, 14:2413, 14:2449, 14:2485. С md три шага в ряд, второй смещён вниз. -->
+<section class="kdm-implementation" id="implementation" aria-labelledby="implementation-title">
+  <div class="kdm-container kdm-implementation__container">
+    <div class="kdm-implementation__intro text-center">
+      <p class="kdm-implementation__eyebrow">Внедрение</p>
+      <h2 class="kdm-implementation__title" id="implementation-title">
+        Внедрение за&nbsp;15 минут.
+        <span class="kdm-implementation__title-accent d-block">Без&nbsp;техзадания и&nbsp;интегратора</span>
+      </h2>
+    </div>
+
+    <ol class="kdm-implementation__steps d-flex flex-column flex-md-row align-items-md-start gap-2 gap-md-4" role="list">
+      @@loop('pages/index/implementation/step.html', 'data/implementation-steps.json')
+    </ol>
+
+    <div class="kdm-implementation__footer d-flex flex-column align-items-center text-center">
+      <p class="kdm-implementation__note">Без&nbsp;программистов, техзадания и&nbsp;обучения сотрудников</p>
+      <button class="kdm-button kdm-button--blue kdm-implementation__cta" type="button" data-kdm-action="signup">Попробовать бесплатно</button>
+    </div>
+  </div>
+</section>

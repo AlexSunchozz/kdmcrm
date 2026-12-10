@@ -1,0 +1,19 @@
+<!-- Figma 18:5223, 18:5207, 18:5191, 18:5175, 18:5159, 18:5143. Слайды выходят за поля контейнера до границы экрана. -->
+<section class="kdm-articles" id="articles" aria-labelledby="articles-title">
+  <picture class="kdm-articles__edge kdm-articles__edge--start" aria-hidden="true">
+    <source media="(min-width: 768px)" srcset="@@root/img/support/divider.svg" width="1440" height="93" />
+    <img src="@@root/img/support/divider-mobile.svg" width="576" height="33" alt="" />
+  </picture>
+  <div class="kdm-container kdm-articles__container">
+    <h2 class="kdm-articles__title text-center" id="articles-title">Полезное про&nbsp;продажи и&nbsp;CRM</h2>
+    <div class="swiper kdm-articles__slider" data-kdm-articles-slider role="group" aria-label="Карточки материалов" tabindex="0">
+      <ul class="swiper-wrapper kdm-articles__list" role="list">
+        @@loop('pages/index/articles/card.html', 'data/articles.json')
+      </ul>
+    </div>
+  </div>
+  <picture class="kdm-articles__edge kdm-articles__edge--end" aria-hidden="true">
+    <source media="(min-width: 768px)" srcset="@@root/img/mission/edge.svg" width="1440" height="93" />
+    <img src="@@root/img/mission/edge-mobile.svg" width="576" height="33" alt="" />
+  </picture>
+</section>

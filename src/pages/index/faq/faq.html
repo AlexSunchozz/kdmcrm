@@ -1,0 +1,12 @@
+<!-- Figma 18:5075, 18:5054, 18:5033, 18:5012, 18:4991, 18:4970. Первый ответ открыт по умолчанию. -->
+<section class="kdm-faq" id="faq" aria-labelledby="faq-title">
+  <div class="kdm-container kdm-faq__container">
+    <header class="kdm-faq__heading text-center">
+      <p class="kdm-faq__eyebrow">Перед началом</p>
+      <h2 class="kdm-faq__title" id="faq-title">Коротко <br class="d-sm-none" />о&nbsp;наболевшем</h2>
+    </header>
+    <div class="kdm-faq__items d-flex flex-column gap-2">
+      @@loop('pages/index/faq/item.html', 'data/faq.json')
+    </div>
+  </div>
+</section>

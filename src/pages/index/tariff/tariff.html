@@ -1,0 +1,48 @@
+<!-- Figma 18:4822, 18:4618, 18:4516, 18:4465, 17:3904, 17:3853. Две колонки с 992 px. -->
+<section class="kdm-tariff" id="tariff" aria-labelledby="tariff-title">
+  <div class="kdm-tariff__decoration" aria-hidden="true">
+    <picture class="kdm-tariff__edge kdm-tariff__edge--top">
+      <source media="(min-width: 768px)" srcset="@@root/img/tariff/top.svg" width="1440" height="93" />
+      <img src="@@root/img/tariff/top-mobile.svg" width="576" height="33" alt="" />
+    </picture>
+    <img class="kdm-tariff__flame" src="@@root/img/tariff/flame.webp" width="2144" height="1966" alt="" loading="lazy" />
+    <picture class="kdm-tariff__edge kdm-tariff__edge--bottom">
+      <source media="(min-width: 768px)" srcset="@@root/img/tariff/bottom.svg" width="1440" height="93" />
+      <img src="@@root/img/tariff/bottom-mobile.svg" width="576" height="33" alt="" />
+    </picture>
+  </div>
+  <div class="kdm-container kdm-tariff__container">
+    <div class="kdm-tariff__content d-flex flex-column flex-lg-row">
+      <div class="kdm-tariff__intro">
+        <div class="kdm-tariff__heading">
+          <p class="kdm-tariff__eyebrow">Стоимость</p>
+          <h2 class="kdm-tariff__title" id="tariff-title">Один понятный тариф</h2>
+        </div>
+        <div class="kdm-tariff__price">
+          <p class="kdm-tariff__rate">
+            <span class="kdm-tariff__amount">2900</span>
+            <span class="kdm-tariff__payment">
+              <span class="kdm-tariff__currency">₽</span>
+              <span class="kdm-tariff__period">/ месяц</span>
+            </span>
+          </p>
+          <p class="kdm-tariff__seats">для&nbsp;ХХ пользователей</p>
+        </div>
+      </div>
+      <div class="kdm-tariff__details">
+        <h3 class="kdm-tariff__subtitle">Вся CRM за&nbsp;одну плату</h3>
+        <ul class="kdm-tariff__features" role="list">
+          @@loop('pages/index/tariff/feature.html', 'data/tariff-features.json')
+        </ul>
+        <div class="kdm-tariff__extras">
+          <h4>Отдельно по&nbsp;запросу</h4>
+          <p>Подключение сайта, телефонии и&nbsp;мессенджеров. <span>Состав и&nbsp;цену согласуем до&nbsp;начала работ.</span></p>
+        </div>
+      </div>
+    </div>
+    <div class="kdm-tariff__actions d-flex flex-column flex-sm-row justify-content-md-center">
+      <button class="kdm-button kdm-button--orange" type="button" data-kdm-action="signup">Попробовать бесплатно</button>
+      <button class="kdm-button kdm-button--blue" type="button" data-kdm-action="purchase-annual">Купить годовую подписку</button>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,8 @@
+.kdm-zilant-testimonial {
+  padding-block: 56px;
+  background: var(--kdm-white);
+
+  @include media-breakpoint-up(xl) {
+    .kdm-testimonial { left: -4px; }
+  }
+}

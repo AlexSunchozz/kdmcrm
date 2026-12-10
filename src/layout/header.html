@@ -1,0 +1,60 @@
+<!-- Figma: 8:893, 8:989, 8:1084, 8:1197, 8:1409, 8:1487 -->
+<header class="kdm-header" data-kdm-header>
+  <div class="kdm-header__frame d-flex align-items-center justify-content-between">
+    <a class="kdm-header__brand d-flex align-items-center" href="/" aria-label="Добрая CRM — главная">
+      <svg class="kdm-header__brand-compact d-md-none" width="86.9899" height="35" aria-hidden="true">
+        <use href="@@root/img/sprite.svg#brand-compact"></use>
+      </svg>
+      <span class="kdm-header__mark d-none d-md-flex align-items-center" aria-hidden="true">
+        <svg width="65.3345" height="57.1384">
+          <use href="@@root/img/sprite.svg#brand-mark"></use>
+        </svg>
+      </span>
+      <svg class="kdm-header__wordmark d-none d-md-block" width="69.188" height="37.6538" aria-hidden="true">
+        <use href="@@root/img/sprite.svg#brand-wordmark"></use>
+      </svg>
+    </a>
+
+    <div class="offcanvas-xl offcanvas-end kdm-header__panel" id="header-menu" tabindex="-1" aria-label="Меню">
+      <div class="offcanvas-header">
+        <svg class="kdm-header__brand-compact d-md-none" width="86.9899" height="35" aria-hidden="true">
+          <use href="@@root/img/sprite.svg#brand-compact"></use>
+        </svg>
+        <span class="kdm-header__mark d-none d-md-flex align-items-center" aria-hidden="true">
+          <svg width="65.3345" height="57.1384">
+            <use href="@@root/img/sprite.svg#brand-mark"></use>
+          </svg>
+        </span>
+        <button class="btn-close" type="button" data-bs-dismiss="offcanvas" data-bs-target="#header-menu"
+          aria-label="Закрыть меню"></button>
+      </div>
+      <div class="offcanvas-body">
+        <nav id="main-navigation" aria-label="Основная навигация">
+          <ul class="kdm-header__links d-flex flex-column flex-xl-row gap-4">
+            @@include('layout/navigation-links.html')
+          </ul>
+        </nav>
+      </div>
+      <div class="kdm-header__panel-actions d-flex d-xl-none flex-shrink-0 align-items-center gap-2 p-3">
+        @@include('layout/header-signup.html')
+        <div class="kdm-header__socials d-flex flex-shrink-0 align-items-center">
+          @@include('layout/header-social-links.html')
+        </div>
+      </div>
+    </div>
+
+    <div class="kdm-header__actions d-flex align-items-center gap-2">
+      @@include('layout/header-signup.html')
+      <div class="kdm-header__socials d-flex align-items-center">
+        @@include('layout/header-social-links.html')
+        <button class="kdm-header__menu d-flex d-xl-none align-items-center justify-content-center" type="button"
+          aria-label="Меню" aria-controls="header-menu" aria-expanded="false" aria-haspopup="dialog"
+          data-bs-toggle="offcanvas" data-bs-target="#header-menu" data-kdm-menu>
+          <svg width="16" height="16" aria-hidden="true">
+            <use href="@@root/img/sprite.svg#menu"></use>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </div>
+</header>

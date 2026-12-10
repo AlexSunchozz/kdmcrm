@@ -1,0 +1,27 @@
+<!-- Figma: 14:2002, 14:2045, 14:2088, 14:2131, 14:2174, 14:2217. С md две колонки, с lg крупные иконки и отступы. -->
+<section class="kdm-integrations" id="integrations" aria-labelledby="integrations-title">
+  <picture class="kdm-integrations__edge kdm-integrations__edge--start" aria-hidden="true">
+    <source media="(min-width: 768px)" srcset="@@root/img/integrations/edge-start-desktop.svg" width="1440" height="93" />
+    <img src="@@root/img/integrations/edge-start-mobile.svg" width="576" height="33" alt="" />
+  </picture>
+
+  <div class="kdm-container kdm-integrations__container">
+    <div class="kdm-integrations__intro text-center">
+      <p class="kdm-integrations__eyebrow">Интеграции</p>
+      <h2 class="kdm-integrations__title" id="integrations-title">
+        Заявки сами
+        <span class="kdm-integrations__title-accent d-block">прилетают в&nbsp;CRM</span>
+      </h2>
+      <p class="kdm-integrations__description">Подключаем сайт, телефонию, чаты и&nbsp;вообще всё, что&nbsp;вы&nbsp;попросите</p>
+    </div>
+
+    <ul class="kdm-integrations__list d-flex flex-wrap gap-2 gap-lg-4">
+      @@loop('pages/index/integrations/card.html', 'data/integrations.json')
+    </ul>
+  </div>
+
+  <picture class="kdm-integrations__edge kdm-integrations__edge--end" aria-hidden="true">
+    <source media="(min-width: 768px)" srcset="@@root/img/integrations/edge-end-desktop.svg" width="1440" height="93" />
+    <img src="@@root/img/integrations/edge-end-mobile.svg" width="576" height="33" alt="" />
+  </picture>
+</section>

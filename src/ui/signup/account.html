@@ -1,0 +1,35 @@
+<form class="kdm-signup__step" data-kdm-signup-step="account" method="post">
+  <p class="kdm-signup__eyebrow">Шаг 1 из&nbsp;4 · Аккаунт</p>
+  <div class="kdm-signup__step-content">
+    <div class="kdm-signup__copy">
+      <h3 tabindex="-1">Создайте аккаунт</h3>
+      <p>Укажите имя, почту и&nbsp;пароль для&nbsp;входа в&nbsp;CRM.</p>
+    </div>
+    <div class="kdm-signup__fields">
+      <div>
+        <label class="visually-hidden" for="signup-name">Имя</label>
+        <input class="form-control" id="signup-name" name="name" autocomplete="given-name" placeholder="Имя" required />
+      </div>
+      <div>
+        <label class="visually-hidden" for="signup-email">Электронная почта</label>
+        <input class="form-control" id="signup-email" name="email" type="email" autocomplete="email" placeholder="Электронная почта*" required />
+      </div>
+      <div>
+        <div class="kdm-signup__password">
+          <label class="visually-hidden" for="signup-password">Пароль</label>
+          <input class="form-control" id="signup-password" name="password" type="password" autocomplete="new-password" placeholder="Пароль" minlength="8" required aria-describedby="signup-password-hint" />
+          <button class="kdm-signup__password-toggle" type="button" data-kdm-signup-password aria-controls="signup-password">Показать</button>
+        </div>
+        <p class="kdm-signup__muted kdm-signup__hint" id="signup-password-hint">Не&nbsp;менее 8 символов</p>
+      </div>
+    </div>
+    <div class="form-check kdm-signup__consent d-flex gap-2">
+      <input class="form-check-input" id="signup-consent" name="consent" type="checkbox" required />
+      <label for="signup-consent">Даю <u>согласие</u> на&nbsp;обработку персональных данных в&nbsp;соответствии <u>с&nbsp;политикой конфиденциальности</u>.</label>
+    </div>
+    <div class="kdm-signup__actions kdm-signup__actions--account">
+      <button class="kdm-button kdm-button--blue" type="submit" disabled>Создать аккаунт</button>
+      <p class="kdm-signup__muted kdm-signup__login">Уже есть аккаунт? <a class="kdm-signup__link" href="#">Войти</a></p>
+    </div>
+  </div>
+</form>

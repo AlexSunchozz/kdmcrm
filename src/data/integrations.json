@@ -1,0 +1,30 @@
+[
+  {
+    "icon": "web",
+    "xlIcon": "web-desktop",
+    "lgIcon": "web-desktop",
+    "title": "Сайт",
+    "description": "Заявка появляется в&nbsp;CRM&nbsp;вместе с&nbsp;источником"
+  },
+  {
+    "icon": "chats",
+    "xlIcon": "chats-desktop",
+    "lgIcon": "chats-desktop",
+    "title": "Чаты и&nbsp;мессенджеры",
+    "description": "Переписка лежит рядом со&nbsp;сделкой"
+  },
+  {
+    "icon": "phone",
+    "xlIcon": "phone-p1200",
+    "lgIcon": "phone-p992",
+    "title": "Телефония",
+    "description": "Звонок записывается в&nbsp;карточку клиента"
+  },
+  {
+    "icon": "ads",
+    "xlIcon": "ads-desktop",
+    "lgIcon": "ads-desktop",
+    "title": "Реклама",
+    "description": "Сравниваете, откуда&nbsp;приходят деньги"
+  }
+]

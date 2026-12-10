@@ -1,0 +1,28 @@
+<!-- Figma: 14:2530, 14:2568, 14:2606, 14:2644, 14:2682, 14:2758. С lg форма справа, на узких экранах под ценой. -->
+<section class="kdm-pricing" id="pricing" aria-labelledby="pricing-title">
+  <div class="kdm-container kdm-pricing__container">
+    <div class="kdm-pricing__frame">
+      <div class="kdm-pricing__panel">
+        <div class="kdm-pricing__heading">
+          <p class="kdm-pricing__eyebrow">Для&nbsp;тех, кому лень даже 15 минут</p>
+          <h2 class="kdm-pricing__title" id="pricing-title">Оплатите год, остальное сделаем мы</h2>
+        </div>
+        <p class="kdm-pricing__description">Настроим CRM, перенесем ваших клиентов, подключим сайт, телефонию и&nbsp;чаты. Вы&nbsp;придете на&nbsp;готовое и&nbsp;просто начнете работать</p>
+
+        <div class="kdm-pricing__price d-flex flex-wrap align-items-start">
+          <div class="kdm-pricing__current d-flex align-items-start">
+            <span class="kdm-pricing__amount">2500</span>
+            <span class="kdm-pricing__unit d-flex">
+              <span class="kdm-pricing__currency">₽</span>
+              <span class="kdm-pricing__period">/ месяц</span>
+            </span>
+          </div>
+          <s class="kdm-pricing__old-price" aria-label="Прежняя цена 2 900 рублей">2&nbsp;900&nbsp;₽</s>
+        </div>
+
+        @@include('pages/index/pricing/request-form.html')
+      </div>
+      <img class="kdm-pricing__flame" src="@@root/img/pricing/flame.webp" width="1254" height="1254" alt="" loading="lazy" decoding="async" />
+    </div>
+  </div>
+</section>

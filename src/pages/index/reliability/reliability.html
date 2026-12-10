@@ -1,0 +1,22 @@
+<!-- Figma: 15:2811, 15:2859, 15:2883, 15:2907, 15:2931, 15:2979. Иллюстрация и текст в двух колонках с sm, преимущества в трёх с lg. -->
+<section class="kdm-reliability" id="reliability" aria-labelledby="reliability-title">
+  <div class="kdm-container kdm-reliability__container">
+    <p class="kdm-reliability__eyebrow">Надежность</p>
+    <h2 class="kdm-reliability__title" id="reliability-title">
+      <span class="kdm-reliability__title-accent d-block">Если вы&nbsp;искали «модный» вайбкодинг&nbsp;—</span>
+      <span class="kdm-reliability__subtitle d-block text-end">мы&nbsp;не&nbsp;сработаемся</span>
+    </h2>
+
+    <div class="kdm-reliability__content d-flex flex-column flex-sm-row align-items-sm-center align-items-md-start">
+      <img class="kdm-reliability__image d-block" src="@@root/img/reliability/developer.webp" width="1254" height="1254" alt="Фирменный персонаж Доброй CRM за ноутбуком" loading="lazy" decoding="async" />
+      <div class="kdm-reliability__copy">
+        <p class="kdm-reliability__lead">Систему написали разработчики, руками, причем своими&nbsp;— без&nbsp;«нейросеть, собери мне&nbsp;CRM»</p>
+        <p class="kdm-reliability__description">Она&nbsp;живет на&nbsp;серверах, данные лежат<br /> в&nbsp;продуманной базе, копии хранятся отдельно. Команда разработчиков поддерживает сервис<br /> и&nbsp;выпускает обновления.</p>
+      </div>
+    </div>
+
+    <ul class="kdm-reliability__benefits d-flex flex-column flex-lg-row gap-4 gap-md-3 gap-xl-4" role="list">
+      @@loop('pages/index/reliability/benefit.html', 'data/reliability-benefits.json')
+    </ul>
+  </div>
+</section>

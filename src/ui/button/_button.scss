@@ -1,0 +1,72 @@
+.kdm-button {
+  @include text('button-label');
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 0;
+  border-radius: $button-radius;
+  background: var(--button-background);
+  color: var(--kdm-white);
+  font-family: inherit;
+  text-align: center;
+  cursor: pointer;
+
+  &:hover,
+  &:focus-visible {
+    background: var(--button-hover);
+  }
+
+  &--blue {
+    --button-background: var(--kdm-blue);
+    --button-hover: var(--kdm-blue-hover);
+
+    box-shadow: $button-shadow-blue;
+  }
+
+  &--orange {
+    --button-background: var(--kdm-orange);
+    --button-hover: var(--kdm-orange-hover);
+
+    box-shadow: $button-shadow-orange;
+  }
+
+  &--header {
+    min-height: 32px;
+    padding: 4px 12px;
+    box-shadow: 0 2px 7px rgba(0, 128, 255, 0.25);
+
+    @include media-breakpoint-up(md) {
+      min-height: 40px;
+      padding: 8px 24px;
+      box-shadow: $button-shadow-blue;
+    }
+  }
+
+  &--hero {
+    min-height: 50px;
+    flex-direction: column;
+    padding: 4px 16px;
+
+    small {
+      margin-top: -6px;
+      font-size: 10px;
+      font-weight: 200;
+    }
+
+    @include media-breakpoint-up(md) {
+      min-height: 56px;
+      min-width: 0;
+      flex: 1 1 0;
+      white-space: nowrap;
+
+      small {
+        font-size: 12px;
+      }
+    }
+
+    @include media-breakpoint-up(xl) {
+      flex: 0 0 auto;
+      padding-inline: 40px;
+    }
+  }
+}

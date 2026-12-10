@@ -1,0 +1,63 @@
+@mixin _type-props($style) {
+  font-size: nth($style, 1);
+  line-height: nth($style, 2);
+  letter-spacing: nth($style, 3);
+  font-weight: nth($style, 4);
+}
+
+@mixin text($name) {
+  @if not map-has-key($type, $name) {
+    @error 'Не определён типографический токен #{$name}.';
+  }
+
+  $style: map-get($type, $name);
+
+  @if map-has-key($type-mobile, $name) {
+    @if not map-has-key($grid-breakpoints, $type-mobile-up) {
+      @error 'Укажите брейкпоинт для перехода от мобильной типографики.';
+    }
+
+    @include _type-props(map-get($type-mobile, $name));
+
+    @include media-breakpoint-up($type-mobile-up) {
+      @include _type-props($style);
+    }
+  } @else {
+    @include _type-props($style);
+  }
+
+  @each $min-width, $size in map-get($type-steps, $name) or () {
+    @media (min-width: $min-width) {
+      font-size: $size;
+    }
+  }
+}
+
+// Переопределение раскладочной утилиты Bootstrap на десктопе.
+@mixin desktop($property, $value, $mq: true) {
+  @if $mq {
+    @include media-breakpoint-up(xl) {
+      #{$property}: $value !important;
+    }
+  } @else {
+    #{$property}: $value !important;
+  }
+}
+
+@mixin section-space($property: padding-top) {
+  @if not map-has-key($section-spaces, base) {
+    @error 'Укажите базовый межсекционный отступ по макетам.';
+  }
+
+  #{$property}: map-get($section-spaces, base);
+
+  @each $breakpoint, $value in map-remove($section-spaces, base) {
+    @if not map-has-key($grid-breakpoints, $breakpoint) {
+      @error 'Неизвестный брейкпоинт Bootstrap: #{$breakpoint}.';
+    }
+
+    @include media-breakpoint-up($breakpoint) {
+      #{$property}: $value;
+    }
+  }
+}

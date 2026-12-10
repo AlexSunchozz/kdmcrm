@@ -1,0 +1,148 @@
+.kdm-articles {
+  --kdm-articles-gap: 8px;
+  --kdm-articles-caption-gap: 16px;
+  --kdm-articles-edge-width: 576px;
+  --kdm-articles-edge-height: 33px;
+
+  position: relative;
+  padding-block: 81px;
+  overflow: clip;
+  background: var(--kdm-line);
+  overflow-wrap: anywhere;
+
+  &__title {
+    @include text('navigation');
+    margin: 0 0 24px;
+    color: var(--kdm-orange);
+    font-size: 10px;
+    text-transform: uppercase;
+  }
+
+  &__slider.swiper {
+    overflow: visible;
+    column-gap: var(--kdm-articles-gap);
+
+    &:focus-visible { outline: 2px solid var(--kdm-ink); outline-offset: 4px; }
+  }
+
+  &__slider:not(.swiper-initialized) { overflow-x: auto; }
+  &__slider:not(.swiper-initialized) &__list { gap: var(--kdm-articles-gap); }
+
+  &__list.swiper-wrapper {
+    height: auto;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  &__card.swiper-slide {
+    display: flex;
+    flex-direction: column;
+    gap: var(--kdm-articles-caption-gap);
+    width: 280px;
+    height: auto;
+  }
+
+  &__card--spreadsheet {
+    --kdm-articles-image-x: -8.19%;
+    --kdm-articles-image-y: -5.57%;
+    --kdm-articles-image-width: 116.39%;
+    --kdm-articles-image-height: 117.07%;
+  }
+
+  &__card--crm-price {
+    --kdm-articles-image-x: -3.77%;
+    --kdm-articles-image-y: -0.1%;
+    --kdm-articles-image-width: 107.37%;
+    --kdm-articles-image-height: 108%;
+  }
+
+  &__card--ad-analytics {
+    --kdm-articles-image-x: -7.66%;
+    --kdm-articles-image-y: -5.57%;
+    --kdm-articles-image-width: 115.32%;
+    --kdm-articles-image-height: 116%;
+  }
+
+  &__media {
+    position: relative;
+    flex: none;
+    overflow: clip;
+    aspect-ratio: 352 / 341;
+    border-radius: 16px;
+    background: var(--kdm-white);
+
+    img {
+      position: absolute;
+      top: var(--kdm-articles-image-y);
+      left: var(--kdm-articles-image-x);
+      width: var(--kdm-articles-image-width);
+      max-width: none;
+      height: var(--kdm-articles-image-height);
+      pointer-events: none;
+    }
+  }
+
+  &__caption {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.3;
+    letter-spacing: -0.02em;
+  }
+
+  &__edge {
+    position: absolute;
+    inset-inline: 0;
+    pointer-events: none;
+
+    img {
+      display: block;
+      width: max(100%, var(--kdm-articles-edge-width));
+      max-width: none;
+      height: var(--kdm-articles-edge-height);
+    }
+
+    &--start { top: 0; }
+    &--end { bottom: 0; }
+    &--end img { transform: rotate(180deg); }
+  }
+
+  @include media-breakpoint-up(md) {
+    --kdm-articles-gap: 16px;
+    --kdm-articles-caption-gap: 24px;
+    --kdm-articles-edge-width: 1440px;
+    --kdm-articles-edge-height: 93px;
+
+    padding-block: 157px;
+
+    &__container { padding-inline: $page-gutter; }
+    &__title { font-size: 14px; }
+  }
+
+  @include media-breakpoint-up(lg) {
+    --kdm-articles-gap: 24px;
+    --kdm-articles-card-width: calc((100% - 2 * var(--kdm-articles-gap)) / 3);
+
+    padding-block: 193px;
+
+    &__container { padding-inline: $page-gutter-tablet; }
+    &__title { margin-bottom: 40px; }
+    &__card.swiper-slide { width: var(--kdm-articles-card-width); }
+    &__caption { font-size: 24px; }
+  }
+
+  @include media-breakpoint-up(xl) {
+    --kdm-articles-inset: clamp(0px, calc((100vw - 1200PX) * 11 / 24), 110px);
+    --kdm-articles-frame: calc(#{$page-gutter-desktop} + var(--kdm-articles-inset));
+
+    padding-block: 200px;
+
+    &__container {
+      // На 1440 px рамка начинается в x=182 и заканчивается в x=1259.
+      padding-inline: var(--kdm-articles-frame) calc(var(--kdm-articles-frame) - var(--kdm-articles-inset) / 110);
+    }
+
+    &__media { height: 341px; aspect-ratio: auto; }
+  }
+}

@@ -1,0 +1,66 @@
+$kdm-prefix: 'kdm';
+
+// Технические параметры масштаба. База 16 согласована с rootValue PostCSS.
+$scale-root: 16;
+$scale-mobile: 375px;
+$scale-floor: 320px;
+$scale-wide: 1920px;
+
+// Заполняются по результатам анализа макетов KDMCRM.
+$colors: (
+  'ink': #262626,
+  'white': #fff,
+  'blue': #0080ff,
+  'blue-hover': #0c6ed1,
+  'orange': #e66950,
+  'orange-hover': #ec5a3d,
+  'line': #f5f5f5,
+  'muted': #f2f2f2,
+);
+$type: (
+  'hero-title': (60px, 1, 0, 600),
+  'hero-duration': (40px, 1, 0, 600),
+  'hero-description': (14px, 1.4, 0, 300),
+  'navigation': (14px, 18px, 0, 600),
+  'button-label': (16px, 24px, 0, 400),
+);
+$type-mobile: (
+  'hero-title': (32px, 0.9, 0, 600),
+  'hero-duration': (22px, 1, 0, 600),
+  'hero-description': (12px, 1.4, 0, 300),
+  'button-label': (14px, 24px, 0, 400),
+);
+$type-mobile-up: md;
+$type-steps: (); // имя → карта (min-width: font-size) в порядке возрастания
+$font-family: 'Geologica', system-ui, sans-serif;
+$fonts: (
+  'Geologica': (
+    (
+      file: 'geologica-cyrillic.woff2',
+      weight: (200 600),
+      style: normal,
+      unicode-range: (U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116),
+    ),
+    (
+      file: 'geologica-latin.woff2',
+      weight: (200 600),
+      style: normal,
+      unicode-range: (U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD),
+    ),
+  ),
+);
+$section-spaces: (); // base → мобильный отступ, ключ Bootstrap → отступ с указанной ширины
+$container-max: 1440px;
+$page-gutter: 16px;
+$page-gutter-tablet: 24px;
+// Между 1200 и 1440: поля контента 48 → 72, поля оболочки хедера 24 → 36.
+$page-gutter-desktop: clamp(48px, calc(10vw - 72px), 72px);
+$frame-gutter-desktop: clamp(24px, calc(5vw - 36px), 36px);
+$button-radius: 6px;
+$button-shadow-blue: 0 8px 14px 0 rgba(0, 128, 255, 0.35);
+$button-shadow-orange: 0 5.573px 9.752px 0 rgba(230, 105, 80, 0.35);
+
+// Подключаем значения шкалы Bootstrap, подтверждённые макетами.
+$spacers: (0: 0, 2: 8px, 3: 16px, 4: 24px);
+$gutters: (0: 0);
+$grid-gutter-width: 0;

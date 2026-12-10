@@ -1,0 +1,12 @@
+@each $family, $faces in $fonts {
+  @each $face in $faces {
+    @font-face {
+      font-family: $family;
+      font-weight: map-get($face, weight);
+      font-style: map-get($face, style);
+      font-display: swap;
+      src: url('../fonts/#{map-get($face, file)}') format('woff2');
+      unicode-range: map-get($face, unicode-range);
+    }
+  }
+}

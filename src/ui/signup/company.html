@@ -1,0 +1,35 @@
+<form class="kdm-signup__step" data-kdm-signup-step="company" method="post" hidden>
+  <p class="kdm-signup__eyebrow">Шаг 3 из&nbsp;4 · Компания</p>
+  <div class="kdm-signup__step-content">
+    <div class="kdm-signup__copy">
+      <h3 tabindex="-1">Расскажите о&nbsp;компании</h3>
+      <p>Название поможет настроить рабочее пространство. Остальное можно заполнить позже.</p>
+    </div>
+    <div class="kdm-signup__fields">
+      <div>
+        <label class="visually-hidden" for="signup-company-name">Название компании</label>
+        <input class="form-control" id="signup-company-name" name="company" autocomplete="organization" placeholder="Название компании" required />
+      </div>
+      <div class="kdm-signup__select">
+        <label class="visually-hidden" for="signup-industry">Чем&nbsp;занимается компания</label>
+        <select class="form-control" id="signup-industry" name="industry">
+          <option value="">Чем занимается компания</option>
+          <option value="services">Услуги</option>
+          <option value="retail">Розничная торговля</option>
+          <option value="wholesale">Оптовая торговля</option>
+          <option value="manufacturing">Производство</option>
+          <option value="other">Другое</option>
+        </select>
+        <img src="@@root/img/signup/select.svg" width="24" height="24" alt="" />
+      </div>
+      <div>
+        <label class="visually-hidden" for="signup-website">Сайт компании</label>
+        <input class="form-control" id="signup-website" name="website" type="url" autocomplete="url" placeholder="Сайт компании" />
+      </div>
+    </div>
+    <div class="kdm-signup__actions">
+      <button class="kdm-button kdm-signup__back" type="button" data-kdm-signup-back>Назад</button>
+      <button class="kdm-button kdm-button--blue" type="submit" disabled>Продолжить</button>
+    </div>
+  </div>
+</form>

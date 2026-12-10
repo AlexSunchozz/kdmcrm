@@ -1,0 +1,31 @@
+<form class="kdm-pricing__form d-flex flex-column gap-3" method="post" aria-describedby="pricing-form-note" data-kdm-pricing-form>
+  <div class="kdm-pricing__fields d-flex flex-column">
+    <div>
+      <label class="visually-hidden" for="pricing-name">Имя</label>
+      <input class="form-control" id="pricing-name" type="text" name="name" autocomplete="name" placeholder="Имя" />
+    </div>
+    <div>
+      <label class="visually-hidden" for="pricing-phone">Телефон</label>
+      <input class="form-control" id="pricing-phone" type="tel" name="phone" autocomplete="tel" placeholder="Телефон*" required />
+    </div>
+  </div>
+
+  <div class="form-check kdm-pricing__consent d-flex align-items-start gap-2">
+    <input class="form-check-input" id="pricing-consent" type="checkbox" name="consent" value="yes" required />
+    <label class="form-check-label" for="pricing-consent">Даю <span class="kdm-pricing__document">согласие</span> на&nbsp;обработку персональных данных в&nbsp;соответствии <span class="kdm-pricing__document">с&nbsp;политикой конфиденциальности.</span></label>
+  </div>
+
+  <div class="kdm-pricing__actions d-flex align-items-center gap-4">
+    <button class="kdm-button kdm-button--blue kdm-pricing__submit" type="submit" disabled>Настройте мне всё</button>
+    <div class="kdm-pricing__contacts d-flex align-items-center gap-3">
+      <a href="https://t.me/naletovm" aria-label="Telegram">
+        <img src="@@root/img/pricing/telegram.svg" width="21" height="18" alt="" />
+      </a>
+      <a href="https://max.ru/u/f9LHodD0cOLhVGYxW2QrOpKnT3zpckAvSPUA_H_cJm9EV1pxKySE5cMNsSo" aria-label="MAX">
+        <img src="@@root/img/pricing/max.svg" width="17.5" height="17.5" alt="" />
+      </a>
+    </div>
+  </div>
+  <p class="kdm-pricing__note" id="pricing-form-note">Ответим в&nbsp;течение 15 минут в&nbsp;рабочее время</p>
+  <p class="kdm-pricing__note" role="status" hidden data-kdm-pricing-status>Отправка заявки пока недоступна. Напишите нам в&nbsp;Telegram или&nbsp;MAX.</p>
+</form>
