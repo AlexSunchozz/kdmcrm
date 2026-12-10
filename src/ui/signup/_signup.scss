@@ -97,6 +97,7 @@
   }
 
   button:focus-visible,
+  &__consent a:focus-visible,
   .form-control:focus,
   .form-check-input:focus,
   &__password:focus-within,
@@ -162,6 +163,8 @@
     font-size: 12px;
     font-weight: 300;
     line-height: 1.3;
+
+    a { color: inherit; text-decoration: underline; }
 
     .form-check-input {
       --#{$prefix}form-check-bg: var(--kdm-white);

@@ -17,7 +17,8 @@ export default function initCookieBanner() {
     banner.hidden = false;
   }
 
-  settings?.addEventListener('click', () => {
+  settings?.addEventListener('click', (event) => {
+    event.preventDefault();
     returnFocus = true;
     banner.hidden = false;
     firstChoice.focus();

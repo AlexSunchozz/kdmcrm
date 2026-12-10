@@ -127,7 +127,7 @@
     label { text-box: trim-both cap alphabetic; cursor: pointer; }
   }
 
-  &__document { text-decoration: underline; }
+  &__document { color: inherit; text-decoration: underline; }
   &__actions { margin-top: 8px; }
 
   &__submit {

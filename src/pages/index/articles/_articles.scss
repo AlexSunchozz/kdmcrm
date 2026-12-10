@@ -38,9 +38,19 @@
   &__card.swiper-slide {
     display: flex;
     flex-direction: column;
-    gap: var(--kdm-articles-caption-gap);
     width: 280px;
     height: auto;
+  }
+
+  &__link {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    gap: var(--kdm-articles-caption-gap);
+    color: inherit;
+    text-decoration: none;
+
+    &:focus-visible { outline: 2px solid var(--kdm-ink); outline-offset: 4px; }
   }
 
   &__card--spreadsheet {

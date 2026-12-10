@@ -37,12 +37,21 @@
 
   &__copyright,
   &__legal {
-    color: rgb(255 255 255 / 60%);
     font-weight: 300;
     line-height: 1.4;
   }
 
-  &__copyright { margin-top: 16px; }
+  &__copyright {
+    margin-top: 16px;
+    color: rgb(255 255 255 / 60%);
+  }
+
+  &__legal a {
+    opacity: 0.6;
+
+    &:hover,
+    &:focus-visible { opacity: 1; }
+  }
 
   &__links {
     @include text('navigation');
@@ -51,19 +60,6 @@
 
   &__links a:hover,
   &__phone:hover { color: var(--kdm-orange); }
-
-  &__cookie-settings {
-    padding: 0;
-    border: 0;
-    background: none;
-    color: inherit;
-    font: inherit;
-    text-align: start;
-    cursor: pointer;
-
-    &:hover { text-decoration: underline; }
-    &:focus-visible { outline: 2px solid var(--kdm-white); outline-offset: 4px; }
-  }
 
   &__contact-details { font-weight: 300; line-height: 1.1; }
 
