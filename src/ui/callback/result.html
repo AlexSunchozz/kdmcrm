@@ -1,0 +1,52 @@
+<div class="modal fade kdm-callback kdm-callback--result" id="callback-result-modal" tabindex="-1"
+  aria-labelledby="callback-result-title" aria-describedby="callback-result-description" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered kdm-callback__dialog">
+    <div class="modal-content kdm-callback__content">
+      <button class="kdm-callback__close" type="button" data-bs-dismiss="modal" aria-label="Закрыть окно">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+          <path d="m1 1 14 14M15 1 1 15" stroke="currentColor" stroke-width="2" />
+        </svg>
+      </button>
+      <div class="modal-body kdm-callback__body-result px-0 pb-0">
+        <h2 class="kdm-callback__title text-center" id="callback-result-title">Получили ваш запрос</h2>
+        <p class="kdm-callback__description text-center" id="callback-result-description">В&nbsp;рабочее время отвечаем практически моментально</p>
+        <div class="kdm-callback__result-content d-flex flex-column align-items-center">
+          <p class="kdm-callback__result-intro text-center">А&nbsp;пока вы&nbsp;ждете, изучите наши&nbsp;соцсети. Там&nbsp;интересно, полезно и&nbsp;бесплатно</p>
+          <div class="kdm-callback__cards d-grid px-4 px-md-0">
+            <a class="kdm-callback__card kdm-callback__card--vk d-grid" target="_blank" href="https://vk.com/kdm_spb">
+              <span class="kdm-callback__card-title">Говорим честно о&nbsp;маркетинге</span>
+              <span class="kdm-callback__card-btn align-self-end">Перейти</span>
+              <img class="kdm-callback__card-art align-self-end" src="@@root/img/trial/vk.svg" width="144" height="90" alt="" />
+            </a>
+            <a class="kdm-callback__card kdm-callback__card--telegram d-grid" target="_blank" href="https://t.me/kdm_spb">
+              <span class="kdm-callback__card-title">Личный блог Доброго Маркетолога</span>
+              <span class="kdm-callback__card-btn align-self-end">Читать</span>
+              <img class="kdm-callback__card-art align-self-end" src="@@root/img/trial/tg.svg" width="120" height="90" alt="" />
+            </a>
+            <!-- Figma 33:1870: до md портрет и ссылка снизу, фоновый знак частично скрыт краем карточки. -->
+            <a class="kdm-callback__card kdm-callback__card--personal d-grid d-md-flex align-items-md-center justify-content-md-between" target="_blank" href="https://t.me/kdmnaletov">
+              <picture class="kdm-callback__card-art">
+                <source media="(max-width: 767.98px)" srcset="@@root/img/callback/personal-art-mobile.svg" />
+                <img class="d-block" src="@@root/img/trial/tg.svg" width="168" height="126" alt="" />
+              </picture>
+              <picture class="kdm-callback__portrait flex-shrink-0">
+                <source media="(max-width: 767.98px)" srcset="@@root/img/callback/personal-portrait-mobile.png" />
+                <img class="d-block" src="@@root/img/trial/mn.webp" width="69" height="69" alt="Михаил Налётов" />
+              </picture>
+              <div class="kdm-callback__card-content d-md-flex flex-column">
+                <span class="kdm-callback__card-title">«Рассказываю, как&nbsp;построить прибыльное агентство <br class="d-md-none" />и&nbsp;не&nbsp;лечь в&nbsp;дурку»</span>
+                <span class="kdm-callback__card-btn d-flex align-items-center">
+                  <picture class="kdm-callback__card-icon flex-shrink-0">
+                    <source media="(max-width: 767.98px)" srcset="@@root/img/callback/personal-icon-mobile.svg" />
+                    <img class="d-block" src="@@root/img/trial/tg-icon.svg" width="18" height="14" alt="" />
+                  </picture>
+                  <span>Канал Михаила Налётова</span>
+                </span>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

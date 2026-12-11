@@ -1,0 +1,55 @@
+<!-- Источник: скриншоты формы «Мы свяжемся» и HTML из задачи. До md поля расположены в одну колонку. -->
+<div class="modal fade kdm-callback" id="callback-modal" tabindex="-1" aria-labelledby="callback-title" aria-describedby="callback-description" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered kdm-callback__dialog">
+    <div class="modal-content kdm-callback__content">
+      <button class="kdm-callback__close" type="button" data-bs-dismiss="modal" aria-label="Закрыть форму">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+          <path d="m1 1 14 14M15 1 1 15" stroke="currentColor" stroke-width="2" />
+        </svg>
+      </button>
+      <div class="modal-body kdm-callback__body">
+        <h2 class="kdm-callback__title text-center" id="callback-title">Мы&nbsp;свяжемся</h2>
+        <p class="kdm-callback__description text-center" id="callback-description">В&nbsp;рабочее время (с&nbsp;10 до&nbsp;19 по&nbsp;Москве) звоним почти сразу</p>
+        <form class="kdm-callback__form" method="post" data-kdm-callback-form>
+          <div class="row kdm-callback__fields">
+            <div class="kdm-callback__field">
+              <label class="visually-hidden" for="callback-name">Имя</label>
+              <input class="form-control kdm-callback__input" id="callback-name" name="name" autocomplete="given-name" placeholder="Имя" required />
+            </div>
+            <div class="kdm-callback__field">
+              <label class="visually-hidden" for="callback-phone">Телефон</label>
+              <div class="kdm-callback__phone">
+                <input class="form-control kdm-callback__input" id="callback-phone" name="phone" type="tel" inputmode="numeric" autocomplete="tel" placeholder="Телефон*" required />
+                <svg class="kdm-callback__valid" width="16" height="12" viewBox="0 0 16 12" fill="none" aria-hidden="true">
+                  <path d="M15 1 5.375 11 1 6.455" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </div>
+            </div>
+          </div>
+          <fieldset class="kdm-callback__channels">
+            <legend>Свяжитесь со&nbsp;мной в:</legend>
+            <div class="d-flex flex-wrap kdm-callback__options">
+              <label class="kdm-callback__option kdm-callback__option--telegram">
+                <input class="form-check-input kdm-callback__checkbox" type="checkbox" name="telegram" />
+                <img src="@@root/img/trial/telegram.svg" width="18" height="18" alt="" />
+                <span>Telegram</span>
+              </label>
+              <label class="kdm-callback__option kdm-callback__option--max">
+                <input class="form-check-input kdm-callback__checkbox" type="checkbox" name="max" />
+                <img src="@@root/img/trial/max.svg" width="18" height="18" alt="" />
+                <span>Max</span>
+              </label>
+            </div>
+          </fieldset>
+          <div class="kdm-callback__actions">
+            <button class="kdm-button kdm-button--blue kdm-callback__submit" type="submit" disabled>Отправить</button>
+            <div class="kdm-callback__consent d-flex align-items-start">
+              <input class="form-check-input kdm-callback__checkbox" id="callback-consent" type="checkbox" name="consent" value="yes" aria-labelledby="callback-consent-text" checked required />
+              <p id="callback-consent-text">Нажимая на&nbsp;кнопку, вы&nbsp;даете свое <a href="https://kdm1.ru/personal/" target="_blank" rel="noopener">согласие</a> на&nbsp;обработку своих персональных данных. Подробнее об&nbsp;обработке данных в&nbsp;<a href="https://kdm1.ru/privacy/" target="_blank" rel="noopener">Политике конфиденциальности</a></p>
+            </div>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
